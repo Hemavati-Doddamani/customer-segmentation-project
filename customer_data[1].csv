@@ -1,0 +1,321 @@
+Customer_ID,Customer_Name,Age,Gender,City,Annual_Income,Purchase_Frequency,Total_Spend,Website_Visits,Support_Tickets,Preferred_Channel,Cluster,Segment
+CUST1001,Customer 001,40,Female,Pune,34445.0,3,6935.0,51,1,Mobile App,1,Customer Group 2
+CUST1002,Customer 002,35,Male,Dharwad,45375.0,10,14903.0,25,3,Store,1,Customer Group 2
+CUST1003,Customer 003,40,Male,Bengaluru,25437.0,5,6294.0,74,1,Mobile App,1,Customer Group 2
+CUST1004,Customer 004,44,Male,Dharwad,31574.0,4,7344.0,64,4,Website,1,Customer Group 2
+CUST1005,Customer 005,35,Male,Chennai,55944.0,6,21658.0,10,1,Store,1,Customer Group 2
+CUST1006,Customer 006,48,Female,Bengaluru,57033.0,8,25876.0,60,5,Mobile App,1,Customer Group 2
+CUST1007,Customer 007,57,Male,Mumbai,53309.0,12,16684.0,35,5,Mobile App,1,Customer Group 2
+CUST1008,Customer 008,22,Male,Hubballi,49254.0,6,19020.0,15,4,Website,1,Customer Group 2
+CUST1009,Customer 009,56,Female,Pune,26637.0,5,9206.0,42,5,Store,1,Customer Group 2
+CUST1010,Customer 010,53,Female,Chennai,46925.0,10,20169.0,44,5,Website,1,Customer Group 2
+CUST1011,Customer 011,24,Female,Mysuru,62686.0,18,33938.0,24,1,Mobile App,0,Customer Group 1
+CUST1012,Customer 012,36,Male,Dharwad,28906.0,3,8464.0,85,5,Mobile App,1,Customer Group 2
+CUST1013,Customer 013,50,Male,Dharwad,84612.0,22,39885.0,16,4,Website,0,Customer Group 1
+CUST1014,Customer 014,39,Male,Pune,81695.0,12,54443.0,21,2,Website,0,Customer Group 1
+CUST1015,Customer 015,39,Female,Mumbai,34768.0,4,5423.0,94,4,Mobile App,1,Customer Group 2
+CUST1016,Customer 016,55,Male,Dharwad,71588.0,6,19883.0,31,2,Store,1,Customer Group 2
+CUST1017,Customer 017,21,Female,Hyderabad,61396.0,7,24892.0,55,5,Store,1,Customer Group 2
+CUST1018,Customer 018,50,Male,Dharwad,61342.0,8,13385.0,51,1,Mobile App,1,Customer Group 2
+CUST1019,Customer 019,27,Female,Mangaluru,47515.0,10,20957.0,25,3,Store,1,Customer Group 2
+CUST1020,Customer 020,25,Male,Chennai,29269.0,2,5531.0,34,5,Website,1,Customer Group 2
+CUST1021,Customer 021,34,Male,Dharwad,31213.0,5,9552.0,38,5,Store,1,Customer Group 2
+CUST1022,Customer 022,31,Female,Mumbai,57627.0,11,15833.0,37,5,Website,1,Customer Group 2
+CUST1023,Customer 023,29,Male,Pune,54260.0,11,23763.0,62,2,Website,1,Customer Group 2
+CUST1024,Customer 024,27,Male,Mangaluru,61906.0,8,22345.0,30,4,Mobile App,1,Customer Group 2
+CUST1025,Customer 025,43,Male,Bengaluru,60432.0,8,7768.0,10,4,Mobile App,1,Customer Group 2
+CUST1026,Customer 026,42,Female,Dharwad,40396.0,7,10005.0,63,4,Website,1,Customer Group 2
+CUST1027,Customer 027,49,Male,Dharwad,30456.0,5,8688.0,76,3,Store,1,Customer Group 2
+CUST1028,Customer 028,54,Female,Mumbai,47147.0,4,10967.0,78,5,Website,1,Customer Group 2
+CUST1029,Customer 029,33,Female,Mumbai,48533.0,8,22678.0,34,5,Store,1,Customer Group 2
+CUST1030,Customer 030,57,Male,Hyderabad,44939.0,3,9321.0,97,5,Mobile App,1,Customer Group 2
+CUST1031,Customer 031,51,Female,Chennai,29049.0,3,9531.0,57,4,Store,1,Customer Group 2
+CUST1032,Customer 032,29,Female,Chennai,93069.0,24,42045.0,10,3,Store,0,Customer Group 1
+CUST1033,Customer 033,50,Male,Hubballi,44635.0,7,16716.0,51,4,Website,1,Customer Group 2
+CUST1034,Customer 034,54,Female,Chennai,25718.0,4,15581.0,51,5,Website,1,Customer Group 2
+CUST1035,Customer 035,54,Female,Pune,67857.0,6,24243.0,39,1,Mobile App,1,Customer Group 2
+CUST1036,Customer 036,49,Female,Bengaluru,31092.0,7,10655.0,96,3,Mobile App,1,Customer Group 2
+CUST1037,Customer 037,37,Female,Mysuru,50825.0,14,17986.0,46,5,Website,1,Customer Group 2
+CUST1038,Customer 038,38,Male,Mysuru,41728.0,7,6664.0,44,3,Mobile App,1,Customer Group 2
+CUST1039,Customer 039,49,Female,Chennai,51417.0,17,23980.0,36,1,Mobile App,1,Customer Group 2
+CUST1040,Customer 040,39,Female,Hyderabad,54661.0,29,43740.0,18,3,Store,0,Customer Group 1
+CUST1041,Customer 041,37,Male,Hubballi,61425.0,17,15037.0,46,3,Store,1,Customer Group 2
+CUST1042,Customer 042,55,Female,Mangaluru,42707.0,8,11169.0,53,3,Website,1,Customer Group 2
+CUST1043,Customer 043,52,Female,Pune,99680.0,16,64995.0,18,3,Mobile App,0,Customer Group 1
+CUST1044,Customer 044,33,Male,Dharwad,46704.0,11,33539.0,35,5,Store,1,Customer Group 2
+CUST1045,Customer 045,51,Female,Pune,55324.0,6,19111.0,61,1,Website,1,Customer Group 2
+CUST1046,Customer 046,24,Female,Mumbai,54283.0,17,24711.0,34,2,Website,1,Customer Group 2
+CUST1047,Customer 047,34,Male,Dharwad,70831.0,31,46469.0,23,1,Website,0,Customer Group 1
+CUST1048,Customer 048,44,Female,Mangaluru,34749.0,7,7204.0,49,1,Website,1,Customer Group 2
+CUST1049,Customer 049,38,Female,Mysuru,46040.0,16,26330.0,39,2,Store,1,Customer Group 2
+CUST1050,Customer 050,45,Female,Hubballi,68847.0,14,46560.0,28,4,Website,0,Customer Group 1
+CUST1051,Customer 051,57,Female,Dharwad,93737.0,31,56635.0,9,2,Mobile App,0,Customer Group 1
+CUST1052,Customer 052,57,Female,Bengaluru,23646.0,8,9852.0,74,4,Mobile App,1,Customer Group 2
+CUST1053,Customer 053,57,Female,Hubballi,50084.0,11,27525.0,59,3,Mobile App,1,Customer Group 2
+CUST1054,Customer 054,28,Female,Bengaluru,61574.0,7,24014.0,49,3,Website,1,Customer Group 2
+CUST1055,Customer 055,49,Female,Mumbai,53871.0,9,27986.0,23,3,Website,1,Customer Group 2
+CUST1056,Customer 056,35,Female,Dharwad,58085.0,13,26945.0,29,4,Website,1,Customer Group 2
+CUST1057,Customer 057,26,Male,Mysuru,25842.0,2,8523.0,72,4,Website,1,Customer Group 2
+CUST1058,Customer 058,39,Female,Hyderabad,81170.0,21,53665.0,20,2,Website,0,Customer Group 1
+CUST1059,Customer 059,25,Male,Hyderabad,43109.0,3,9641.0,61,5,Store,1,Customer Group 2
+CUST1060,Customer 060,33,Female,Mumbai,54834.0,17,22990.0,45,1,Store,1,Customer Group 2
+CUST1061,Customer 061,47,Female,Dharwad,52318.0,5,26657.0,33,5,Website,1,Customer Group 2
+CUST1062,Customer 062,37,Male,Hubballi,106484.0,21,46184.0,22,3,Website,0,Customer Group 1
+CUST1063,Customer 063,39,Male,Pune,31569.0,8,5827.0,43,2,Store,1,Customer Group 2
+CUST1064,Customer 064,52,Female,Dharwad,41888.0,6,11772.0,44,4,Store,1,Customer Group 2
+CUST1065,Customer 065,51,Female,Hubballi,66029.0,12,60093.0,3,3,Mobile App,0,Customer Group 1
+CUST1066,Customer 066,30,Female,Mysuru,28117.0,7,12154.0,87,3,Mobile App,1,Customer Group 2
+CUST1067,Customer 067,47,Female,Chennai,60237.0,17,11910.0,55,2,Store,1,Customer Group 2
+CUST1068,Customer 068,42,Male,Bengaluru,47388.0,15,14384.0,40,5,Store,1,Customer Group 2
+CUST1069,Customer 069,41,Male,Dharwad,56400.0,19,59226.0,20,3,Mobile App,0,Customer Group 1
+CUST1070,Customer 070,52,Male,Hyderabad,52094.0,20,55636.0,7,3,Mobile App,0,Customer Group 1
+CUST1071,Customer 071,23,Female,Chennai,33405.0,7,10689.0,50,3,Website,1,Customer Group 2
+CUST1072,Customer 072,50,Male,Dharwad,28735.0,3,8831.0,42,1,Mobile App,1,Customer Group 2
+CUST1073,Customer 073,36,Female,Mysuru,32692.0,7,8517.0,35,3,Mobile App,1,Customer Group 2
+CUST1074,Customer 074,42,Female,Mysuru,57811.0,17,24038.0,46,4,Website,1,Customer Group 2
+CUST1075,Customer 075,51,Female,Chennai,17253.0,3,6132.0,39,1,Website,1,Customer Group 2
+CUST1076,Customer 076,57,Female,Mumbai,70883.0,10,21414.0,56,3,Mobile App,1,Customer Group 2
+CUST1077,Customer 077,28,Female,Mysuru,86088.0,23,66130.0,2,1,Store,0,Customer Group 1
+CUST1078,Customer 078,38,Male,Mumbai,45702.0,9,29187.0,15,2,Mobile App,1,Customer Group 2
+CUST1079,Customer 079,41,Female,Bengaluru,41860.0,15,24725.0,24,3,Mobile App,1,Customer Group 2
+CUST1080,Customer 080,50,Male,Pune,47306.0,6,15484.0,57,4,Website,1,Customer Group 2
+CUST1081,Customer 081,30,Female,Bengaluru,40153.0,2,9243.0,78,1,Website,1,Customer Group 2
+CUST1082,Customer 082,35,Female,Hubballi,40748.0,4,11659.0,56,2,Store,1,Customer Group 2
+CUST1083,Customer 083,57,Male,Mangaluru,47944.0,12,16275.0,42,1,Website,1,Customer Group 2
+CUST1084,Customer 084,38,Female,Pune,36885.0,2,8883.0,62,2,Mobile App,1,Customer Group 2
+CUST1085,Customer 085,35,Male,Hubballi,51681.0,13,25349.0,36,1,Store,1,Customer Group 2
+CUST1086,Customer 086,32,Male,Bengaluru,67315.0,11,23446.0,37,4,Mobile App,1,Customer Group 2
+CUST1087,Customer 087,33,Male,Pune,51999.0,7,16860.0,18,2,Mobile App,1,Customer Group 2
+CUST1088,Customer 088,23,Female,Dharwad,33465.0,4,7930.0,69,1,Website,1,Customer Group 2
+CUST1089,Customer 089,40,Male,Hyderabad,40723.0,17,28331.0,61,1,Website,1,Customer Group 2
+CUST1090,Customer 090,47,Male,Mysuru,69029.0,28,57065.0,25,2,Website,0,Customer Group 1
+CUST1091,Customer 091,40,Male,Mangaluru,51951.0,11,29103.0,26,2,Store,1,Customer Group 2
+CUST1092,Customer 092,24,Male,Hyderabad,52780.0,17,21882.0,36,2,Mobile App,1,Customer Group 2
+CUST1093,Customer 093,41,Female,Hyderabad,97276.0,26,52583.0,31,2,Mobile App,0,Customer Group 1
+CUST1094,Customer 094,33,Female,Bengaluru,89641.0,13,47518.0,3,4,Store,0,Customer Group 1
+CUST1095,Customer 095,57,Male,Chennai,70710.0,17,19976.0,12,3,Mobile App,0,Customer Group 1
+CUST1096,Customer 096,41,Female,Hubballi,39473.0,4,6585.0,95,2,Website,1,Customer Group 2
+CUST1097,Customer 097,23,Male,Hubballi,112147.0,17,37081.0,26,3,Store,0,Customer Group 1
+CUST1098,Customer 098,31,Female,Bengaluru,54060.0,17,28489.0,59,2,Mobile App,1,Customer Group 2
+CUST1099,Customer 099,39,Female,Hubballi,35410.0,16,26044.0,42,4,Mobile App,1,Customer Group 2
+CUST1100,Customer 100,35,Female,Hyderabad,95272.0,16,67527.0,21,5,Store,0,Customer Group 1
+CUST1101,Customer 101,21,Male,Bengaluru,49865.0,10,15661.0,50,4,Store,1,Customer Group 2
+CUST1102,Customer 102,23,Female,Bengaluru,41164.0,6,26246.0,31,1,Website,1,Customer Group 2
+CUST1103,Customer 103,32,Female,Mangaluru,53752.0,5,27442.0,32,1,Store,1,Customer Group 2
+CUST1104,Customer 104,31,Male,Dharwad,116266.0,30,62614.0,18,1,Store,0,Customer Group 1
+CUST1105,Customer 105,21,Male,Dharwad,98909.0,23,75925.0,12,4,Mobile App,0,Customer Group 1
+CUST1106,Customer 106,29,Male,Mysuru,37166.0,6,7160.0,59,2,Website,1,Customer Group 2
+CUST1107,Customer 107,41,Male,Dharwad,36317.0,8,11672.0,45,2,Mobile App,1,Customer Group 2
+CUST1108,Customer 108,44,Female,Mangaluru,50721.0,9,20298.0,58,5,Mobile App,1,Customer Group 2
+CUST1109,Customer 109,43,Male,Bengaluru,27484.0,17,21483.0,64,2,Store,1,Customer Group 2
+CUST1110,Customer 110,29,Female,Mumbai,97468.0,12,51053.0,26,5,Mobile App,0,Customer Group 1
+CUST1111,Customer 111,37,Male,Hyderabad,55561.0,10,18451.0,16,5,Website,1,Customer Group 2
+CUST1112,Customer 112,26,Female,Mysuru,55950.0,13,19891.0,38,3,Website,1,Customer Group 2
+CUST1113,Customer 113,33,Male,Pune,61261.0,14,25542.0,11,5,Store,1,Customer Group 2
+CUST1114,Customer 114,48,Female,Mysuru,53642.0,9,22542.0,44,2,Website,1,Customer Group 2
+CUST1115,Customer 115,35,Female,Mumbai,88289.0,23,76069.0,27,5,Store,0,Customer Group 1
+CUST1116,Customer 116,35,Female,Pune,38141.0,8,8147.0,58,4,Mobile App,1,Customer Group 2
+CUST1117,Customer 117,31,Male,Pune,44453.0,6,23746.0,17,5,Store,1,Customer Group 2
+CUST1118,Customer 118,41,Male,Mumbai,28799.0,8,6974.0,65,2,Mobile App,1,Customer Group 2
+CUST1119,Customer 119,24,Female,Mysuru,32109.0,5,10152.0,33,3,Website,1,Customer Group 2
+CUST1120,Customer 120,27,Male,Bengaluru,98178.0,25,53483.0,19,4,Store,0,Customer Group 1
+CUST1121,Customer 121,22,Female,Mysuru,55039.0,12,20801.0,55,1,Store,1,Customer Group 2
+CUST1122,Customer 122,53,Female,Mumbai,62495.0,5,12699.0,63,2,Mobile App,1,Customer Group 2
+CUST1123,Customer 123,43,Female,Dharwad,55181.0,15,19008.0,20,5,Mobile App,1,Customer Group 2
+CUST1124,Customer 124,37,Female,Dharwad,48237.0,11,21622.0,56,1,Store,1,Customer Group 2
+CUST1125,Customer 125,44,Male,Mangaluru,31376.0,7,7821.0,54,1,Website,1,Customer Group 2
+CUST1126,Customer 126,42,Male,Bengaluru,114493.0,21,49807.0,15,2,Website,0,Customer Group 1
+CUST1127,Customer 127,29,Female,Bengaluru,35910.0,5,9283.0,38,5,Mobile App,1,Customer Group 2
+CUST1128,Customer 128,23,Male,Bengaluru,55714.0,11,20548.0,19,2,Website,1,Customer Group 2
+CUST1129,Customer 129,37,Female,Pune,62676.0,12,18056.0,54,4,Store,1,Customer Group 2
+CUST1130,Customer 130,33,Male,Mangaluru,53823.0,9,15536.0,46,3,Mobile App,1,Customer Group 2
+CUST1131,Customer 131,56,Male,Dharwad,79904.0,18,56558.0,14,2,Website,0,Customer Group 1
+CUST1132,Customer 132,39,Female,Mumbai,38132.0,2,10279.0,83,1,Website,1,Customer Group 2
+CUST1133,Customer 133,29,Male,Pune,51515.0,5,14142.0,12,3,Store,1,Customer Group 2
+CUST1134,Customer 134,23,Female,Hubballi,41741.0,11,8325.0,63,3,Mobile App,1,Customer Group 2
+CUST1135,Customer 135,22,Male,Bengaluru,27484.0,3,10128.0,29,4,Mobile App,1,Customer Group 2
+CUST1136,Customer 136,54,Male,Mysuru,62234.0,18,54835.0,12,3,Website,0,Customer Group 1
+CUST1137,Customer 137,24,Female,Mangaluru,51956.0,16,16865.0,62,5,Store,1,Customer Group 2
+CUST1138,Customer 138,54,Male,Chennai,47828.0,16,15544.0,40,1,Store,1,Customer Group 2
+CUST1139,Customer 139,32,Male,Hyderabad,35236.0,7,4615.0,87,1,Store,1,Customer Group 2
+CUST1140,Customer 140,44,Male,Dharwad,66590.0,6,23458.0,46,4,Website,1,Customer Group 2
+CUST1141,Customer 141,46,Female,Hubballi,45237.0,7,4543.0,57,1,Mobile App,1,Customer Group 2
+CUST1142,Customer 142,30,Female,Chennai,31821.0,9,23205.0,28,1,Website,1,Customer Group 2
+CUST1143,Customer 143,28,Male,Chennai,47732.0,6,14428.0,23,2,Mobile App,1,Customer Group 2
+CUST1144,Customer 144,22,Female,Pune,34273.0,4,9812.0,35,2,Store,1,Customer Group 2
+CUST1145,Customer 145,54,Male,Mysuru,55669.0,10,26609.0,60,3,Website,1,Customer Group 2
+CUST1146,Customer 146,39,Female,Chennai,33132.0,7,6850.0,61,4,Website,1,Customer Group 2
+CUST1147,Customer 147,47,Female,Bengaluru,56965.0,9,28553.0,46,4,Store,1,Customer Group 2
+CUST1148,Customer 148,30,Male,Bengaluru,46231.0,9,2572.0,25,5,Mobile App,1,Customer Group 2
+CUST1149,Customer 149,39,Female,Bengaluru,27520.0,5,3956.0,41,2,Mobile App,1,Customer Group 2
+CUST1150,Customer 150,29,Male,Chennai,34373.0,12,21559.0,60,2,Store,1,Customer Group 2
+CUST1151,Customer 151,48,Male,Bengaluru,23219.0,3,14088.0,57,3,Store,1,Customer Group 2
+CUST1152,Customer 152,54,Female,Bengaluru,37171.0,5,9729.0,84,5,Mobile App,1,Customer Group 2
+CUST1153,Customer 153,29,Male,Dharwad,67252.0,10,19467.0,51,4,Store,1,Customer Group 2
+CUST1154,Customer 154,35,Male,Hubballi,56448.0,5,31859.0,39,5,Website,1,Customer Group 2
+CUST1155,Customer 155,37,Female,Hubballi,47382.0,15,31592.0,15,2,Store,1,Customer Group 2
+CUST1156,Customer 156,39,Female,Chennai,21763.0,3,13204.0,67,2,Website,1,Customer Group 2
+CUST1157,Customer 157,53,Female,Hyderabad,45826.0,15,17844.0,43,2,Mobile App,1,Customer Group 2
+CUST1158,Customer 158,24,Male,Dharwad,91230.0,25,43996.0,4,1,Mobile App,0,Customer Group 1
+CUST1159,Customer 159,27,Female,Dharwad,72870.0,9,18923.0,25,1,Mobile App,1,Customer Group 2
+CUST1160,Customer 160,36,Male,Bengaluru,105242.0,28,41887.0,27,4,Website,0,Customer Group 1
+CUST1161,Customer 161,21,Female,Pune,60135.0,25,30945.0,8,3,Mobile App,0,Customer Group 1
+CUST1162,Customer 162,52,Male,Pune,126484.0,31,54361.0,29,2,Store,0,Customer Group 1
+CUST1163,Customer 163,39,Male,Bengaluru,62306.0,13,19433.0,63,4,Website,1,Customer Group 2
+CUST1164,Customer 164,21,Female,Bengaluru,38128.0,13,20700.0,12,2,Store,1,Customer Group 2
+CUST1165,Customer 165,38,Female,Mumbai,32505.0,2,12131.0,44,3,Mobile App,1,Customer Group 2
+CUST1166,Customer 166,40,Female,Dharwad,124301.0,14,42367.0,20,3,Mobile App,0,Customer Group 1
+CUST1167,Customer 167,32,Male,Hubballi,87899.0,12,49484.0,32,3,Mobile App,0,Customer Group 1
+CUST1168,Customer 168,39,Female,Hyderabad,110998.0,20,34107.0,16,1,Mobile App,0,Customer Group 1
+CUST1169,Customer 169,36,Male,Mysuru,55203.0,6,16442.0,50,2,Store,1,Customer Group 2
+CUST1170,Customer 170,43,Male,Mysuru,23630.0,2,9464.0,92,2,Website,1,Customer Group 2
+CUST1171,Customer 171,45,Male,Mysuru,27880.0,7,6247.0,74,5,Mobile App,1,Customer Group 2
+CUST1172,Customer 172,36,Male,Hyderabad,34430.0,4,7603.0,55,4,Website,1,Customer Group 2
+CUST1173,Customer 173,49,Male,Mysuru,30927.0,5,13729.0,33,3,Mobile App,1,Customer Group 2
+CUST1174,Customer 174,30,Female,Bengaluru,31644.0,6,7748.0,37,5,Website,1,Customer Group 2
+CUST1175,Customer 175,42,Female,Bengaluru,67072.0,9,21200.0,17,4,Website,1,Customer Group 2
+CUST1176,Customer 176,45,Male,Bengaluru,83070.0,12,49989.0,31,4,Store,0,Customer Group 1
+CUST1177,Customer 177,22,Female,Hubballi,36651.0,8,7568.0,64,5,Store,1,Customer Group 2
+CUST1178,Customer 178,33,Female,Mangaluru,44674.0,13,23782.0,35,5,Mobile App,1,Customer Group 2
+CUST1179,Customer 179,48,Female,Mysuru,127132.0,18,63395.0,7,3,Mobile App,0,Customer Group 1
+CUST1180,Customer 180,50,Female,Bengaluru,30941.0,5,5920.0,27,2,Mobile App,1,Customer Group 2
+CUST1181,Customer 181,29,Female,Hubballi,61063.0,11,25646.0,54,4,Mobile App,1,Customer Group 2
+CUST1182,Customer 182,35,Female,Mumbai,51869.0,17,21990.0,33,5,Website,1,Customer Group 2
+CUST1183,Customer 183,47,Male,Hyderabad,33856.0,2,10610.0,70,3,Website,1,Customer Group 2
+CUST1184,Customer 184,33,Male,Mumbai,35396.0,8,8270.0,87,4,Mobile App,1,Customer Group 2
+CUST1185,Customer 185,24,Male,Mumbai,68847.0,17,27852.0,16,1,Store,0,Customer Group 1
+CUST1186,Customer 186,33,Male,Bengaluru,24838.0,8,7255.0,63,4,Store,1,Customer Group 2
+CUST1187,Customer 187,56,Female,Mangaluru,51332.0,11,16128.0,47,4,Store,1,Customer Group 2
+CUST1188,Customer 188,26,Female,Mumbai,57718.0,17,25846.0,45,3,Mobile App,1,Customer Group 2
+CUST1189,Customer 189,32,Female,Bengaluru,41703.0,6,7457.0,70,1,Mobile App,1,Customer Group 2
+CUST1190,Customer 190,23,Female,Hubballi,25392.0,6,9020.0,80,3,Website,1,Customer Group 2
+CUST1191,Customer 191,28,Male,Mumbai,65501.0,29,66125.0,5,3,Mobile App,0,Customer Group 1
+CUST1192,Customer 192,26,Male,Chennai,46849.0,12,16446.0,23,4,Store,1,Customer Group 2
+CUST1193,Customer 193,22,Female,Mysuru,18839.0,5,6965.0,93,5,Website,1,Customer Group 2
+CUST1194,Customer 194,47,Male,Mumbai,69473.0,5,23117.0,17,2,Website,1,Customer Group 2
+CUST1195,Customer 195,54,Male,Hubballi,26217.0,7,10070.0,82,3,Store,1,Customer Group 2
+CUST1196,Customer 196,23,Female,Dharwad,64099.0,13,36228.0,27,5,Mobile App,0,Customer Group 1
+CUST1197,Customer 197,25,Male,Bengaluru,54299.0,14,26628.0,37,3,Website,1,Customer Group 2
+CUST1198,Customer 198,47,Female,Chennai,45169.0,5,24374.0,14,3,Website,1,Customer Group 2
+CUST1199,Customer 199,39,Female,Hubballi,98179.0,30,50812.0,34,3,Website,0,Customer Group 1
+CUST1200,Customer 200,25,Female,Mangaluru,59548.0,7,17475.0,40,2,Website,1,Customer Group 2
+CUST1201,Customer 201,48,Male,Mysuru,52214.0,6,18176.0,27,5,Website,1,Customer Group 2
+CUST1202,Customer 202,22,Female,Bengaluru,107737.0,15,45711.0,4,2,Mobile App,0,Customer Group 1
+CUST1203,Customer 203,28,Male,Hyderabad,68851.0,15,61553.0,10,4,Store,0,Customer Group 1
+CUST1204,Customer 204,33,Female,Mumbai,24551.0,6,3513.0,67,4,Store,1,Customer Group 2
+CUST1205,Customer 205,51,Female,Mysuru,101330.0,25,56316.0,7,4,Store,0,Customer Group 1
+CUST1206,Customer 206,53,Male,Bengaluru,61513.0,12,13395.0,15,5,Mobile App,1,Customer Group 2
+CUST1207,Customer 207,50,Female,Chennai,99832.0,12,45655.0,21,1,Mobile App,0,Customer Group 1
+CUST1208,Customer 208,50,Female,Chennai,60872.0,17,32440.0,30,4,Store,0,Customer Group 1
+CUST1209,Customer 209,28,Male,Hyderabad,80627.0,13,44125.0,28,1,Website,0,Customer Group 1
+CUST1210,Customer 210,55,Male,Mysuru,60422.0,16,27643.0,49,3,Website,1,Customer Group 2
+CUST1211,Customer 211,49,Female,Pune,24259.0,8,11999.0,57,1,Mobile App,1,Customer Group 2
+CUST1212,Customer 212,38,Female,Mangaluru,30187.0,2,11535.0,26,3,Store,1,Customer Group 2
+CUST1213,Customer 213,37,Male,Dharwad,78310.0,23,61114.0,3,5,Store,0,Customer Group 1
+CUST1214,Customer 214,54,Female,Hubballi,57048.0,7,25008.0,40,5,Store,1,Customer Group 2
+CUST1215,Customer 215,41,Female,Hubballi,89592.0,18,45667.0,10,4,Mobile App,0,Customer Group 1
+CUST1216,Customer 216,29,Female,Mumbai,33892.0,2,10711.0,96,1,Store,1,Customer Group 2
+CUST1217,Customer 217,46,Female,Pune,43336.0,11,26640.0,36,2,Mobile App,1,Customer Group 2
+CUST1218,Customer 218,41,Female,Pune,27681.0,4,9493.0,27,5,Store,1,Customer Group 2
+CUST1219,Customer 219,32,Male,Pune,89768.0,20,49819.0,8,5,Mobile App,0,Customer Group 1
+CUST1220,Customer 220,28,Female,Hubballi,75838.0,12,18463.0,10,4,Store,1,Customer Group 2
+CUST1221,Customer 221,31,Male,Chennai,29173.0,7,8840.0,89,3,Website,1,Customer Group 2
+CUST1222,Customer 222,26,Female,Mumbai,49857.0,11,18275.0,37,3,Mobile App,1,Customer Group 2
+CUST1223,Customer 223,35,Female,Hyderabad,70695.0,19,66867.0,22,3,Store,0,Customer Group 1
+CUST1224,Customer 224,22,Female,Mangaluru,33091.0,6,6520.0,88,3,Store,1,Customer Group 2
+CUST1225,Customer 225,55,Female,Dharwad,62944.0,8,18901.0,44,2,Website,1,Customer Group 2
+CUST1226,Customer 226,47,Female,Pune,86477.0,13,68109.0,11,2,Mobile App,0,Customer Group 1
+CUST1227,Customer 227,31,Female,Mysuru,34985.0,8,9313.0,51,2,Mobile App,1,Customer Group 2
+CUST1228,Customer 228,35,Female,Bengaluru,54018.0,7,17779.0,49,2,Mobile App,1,Customer Group 2
+CUST1229,Customer 229,54,Male,Bengaluru,25737.0,4,6162.0,56,5,Store,1,Customer Group 2
+CUST1230,Customer 230,39,Female,Chennai,96975.0,17,48403.0,26,1,Mobile App,0,Customer Group 1
+CUST1231,Customer 231,34,Female,Mysuru,42711.0,2,9046.0,85,4,Store,1,Customer Group 2
+CUST1232,Customer 232,28,Male,Hyderabad,51286.0,6,19466.0,63,4,Website,1,Customer Group 2
+CUST1233,Customer 233,54,Female,Hyderabad,60211.0,11,21579.0,15,3,Mobile App,1,Customer Group 2
+CUST1234,Customer 234,33,Male,Dharwad,69109.0,8,21590.0,13,5,Store,1,Customer Group 2
+CUST1235,Customer 235,49,Male,Bengaluru,87784.0,27,47751.0,21,1,Mobile App,0,Customer Group 1
+CUST1236,Customer 236,34,Female,Hyderabad,39863.0,7,13556.0,66,5,Store,1,Customer Group 2
+CUST1237,Customer 237,50,Male,Dharwad,65341.0,13,15270.0,50,2,Mobile App,1,Customer Group 2
+CUST1238,Customer 238,37,Male,Hubballi,49307.0,14,32972.0,46,4,Store,1,Customer Group 2
+CUST1239,Customer 239,25,Female,Bengaluru,74179.0,9,15761.0,31,3,Mobile App,1,Customer Group 2
+CUST1240,Customer 240,36,Male,Hyderabad,66025.0,10,10794.0,62,4,Mobile App,1,Customer Group 2
+CUST1241,Customer 241,42,Male,Mangaluru,56497.0,17,31058.0,20,2,Mobile App,0,Customer Group 1
+CUST1242,Customer 242,57,Female,Hubballi,79322.0,22,36196.0,9,1,Store,0,Customer Group 1
+CUST1243,Customer 243,38,Male,Bengaluru,56697.0,7,30996.0,14,5,Mobile App,1,Customer Group 2
+CUST1244,Customer 244,47,Male,Bengaluru,63705.0,6,27636.0,28,2,Website,1,Customer Group 2
+CUST1245,Customer 245,27,Male,Mumbai,49825.0,7,22528.0,58,3,Mobile App,1,Customer Group 2
+CUST1246,Customer 246,46,Male,Mumbai,32702.0,4,11984.0,25,3,Website,1,Customer Group 2
+CUST1247,Customer 247,54,Female,Chennai,76873.0,25,60958.0,10,1,Mobile App,0,Customer Group 1
+CUST1248,Customer 248,50,Male,Bengaluru,48982.0,17,29160.0,44,3,Mobile App,1,Customer Group 2
+CUST1249,Customer 249,55,Female,Bengaluru,29555.0,6,10709.0,31,5,Store,1,Customer Group 2
+CUST1250,Customer 250,45,Male,Mumbai,69241.0,6,22656.0,56,3,Website,1,Customer Group 2
+CUST1251,Customer 251,47,Female,Hyderabad,53395.0,8,19742.0,48,3,Store,1,Customer Group 2
+CUST1252,Customer 252,23,Female,Mangaluru,64481.0,15,23430.0,27,5,Store,1,Customer Group 2
+CUST1253,Customer 253,34,Female,Mysuru,42222.0,6,19469.0,26,3,Mobile App,1,Customer Group 2
+CUST1254,Customer 254,43,Male,Mysuru,63127.0,24,41815.0,27,1,Website,0,Customer Group 1
+CUST1255,Customer 255,35,Male,Bengaluru,35668.0,2,14318.0,61,1,Mobile App,1,Customer Group 2
+CUST1256,Customer 256,32,Male,Mangaluru,39987.0,8,7930.0,35,4,Store,1,Customer Group 2
+CUST1257,Customer 257,48,Male,Mumbai,60360.0,15,21693.0,27,2,Mobile App,1,Customer Group 2
+CUST1258,Customer 258,35,Female,Chennai,47134.0,14,27984.0,42,5,Mobile App,1,Customer Group 2
+CUST1259,Customer 259,27,Female,Pune,105649.0,26,72129.0,33,5,Mobile App,0,Customer Group 1
+CUST1260,Customer 260,44,Male,Chennai,98994.0,28,61040.0,17,3,Mobile App,0,Customer Group 1
+CUST1261,Customer 261,44,Male,Hubballi,48218.0,9,15660.0,12,1,Website,1,Customer Group 2
+CUST1262,Customer 262,35,Female,Bengaluru,86645.0,27,40101.0,29,4,Mobile App,0,Customer Group 1
+CUST1263,Customer 263,40,Female,Pune,62445.0,11,26242.0,40,4,Store,1,Customer Group 2
+CUST1264,Customer 264,30,Male,Bengaluru,26077.0,4,7976.0,49,5,Store,1,Customer Group 2
+CUST1265,Customer 265,29,Female,Mangaluru,55302.0,10,20773.0,51,1,Store,1,Customer Group 2
+CUST1266,Customer 266,42,Male,Mysuru,64042.0,11,18003.0,50,1,Website,1,Customer Group 2
+CUST1267,Customer 267,32,Female,Pune,55928.0,16,17568.0,43,2,Website,1,Customer Group 2
+CUST1268,Customer 268,55,Female,Pune,39531.0,7,9249.0,58,5,Store,1,Customer Group 2
+CUST1269,Customer 269,50,Female,Mangaluru,56851.0,12,18422.0,18,3,Mobile App,1,Customer Group 2
+CUST1270,Customer 270,49,Male,Chennai,49713.0,9,18153.0,11,3,Website,1,Customer Group 2
+CUST1271,Customer 271,43,Male,Bengaluru,51254.0,9,23088.0,24,5,Website,1,Customer Group 2
+CUST1272,Customer 272,31,Male,Hubballi,34128.0,6,7306.0,73,4,Website,1,Customer Group 2
+CUST1273,Customer 273,43,Male,Bengaluru,71744.0,23,36856.0,30,1,Website,0,Customer Group 1
+CUST1274,Customer 274,38,Female,Dharwad,28822.0,2,4618.0,62,3,Website,1,Customer Group 2
+CUST1275,Customer 275,49,Female,Pune,37778.0,7,10211.0,54,4,Mobile App,1,Customer Group 2
+CUST1276,Customer 276,30,Male,Pune,66296.0,9,19708.0,35,3,Mobile App,1,Customer Group 2
+CUST1277,Customer 277,46,Male,Mysuru,61437.0,8,22200.0,59,1,Website,1,Customer Group 2
+CUST1278,Customer 278,29,Male,Mumbai,81821.0,31,48976.0,17,3,Store,0,Customer Group 1
+CUST1279,Customer 279,40,Female,Mangaluru,60185.0,10,25928.0,33,4,Mobile App,1,Customer Group 2
+CUST1280,Customer 280,37,Female,Dharwad,40552.0,14,16875.0,11,2,Mobile App,1,Customer Group 2
+CUST1281,Customer 281,32,Male,Hyderabad,23435.0,8,9420.0,74,4,Store,1,Customer Group 2
+CUST1282,Customer 282,24,Female,Hubballi,59899.0,12,25282.0,10,4,Store,1,Customer Group 2
+CUST1283,Customer 283,27,Female,Hubballi,71502.0,15,40164.0,12,2,Store,0,Customer Group 1
+CUST1284,Customer 284,54,Male,Mysuru,43539.0,16,25363.0,29,2,Store,1,Customer Group 2
+CUST1285,Customer 285,53,Male,Mysuru,105006.0,17,41521.0,18,5,Mobile App,0,Customer Group 1
+CUST1286,Customer 286,56,Male,Mangaluru,18820.0,8,9146.0,61,2,Website,1,Customer Group 2
+CUST1287,Customer 287,49,Female,Bengaluru,57498.0,7,16631.0,44,3,Store,1,Customer Group 2
+CUST1288,Customer 288,41,Male,Hubballi,48270.0,5,15031.0,26,1,Store,1,Customer Group 2
+CUST1289,Customer 289,55,Female,Hubballi,29708.0,3,6333.0,91,5,Website,1,Customer Group 2
+CUST1290,Customer 290,32,Female,Bengaluru,76639.0,19,44501.0,33,5,Store,0,Customer Group 1
+CUST1291,Customer 291,56,Female,Pune,54075.0,5,20953.0,43,5,Mobile App,1,Customer Group 2
+CUST1292,Customer 292,47,Female,Hyderabad,38724.0,4,9132.0,87,5,Mobile App,1,Customer Group 2
+CUST1293,Customer 293,55,Male,Bengaluru,41275.0,2,11207.0,34,1,Website,1,Customer Group 2
+CUST1294,Customer 294,54,Female,Dharwad,28487.0,7,7542.0,52,3,Mobile App,1,Customer Group 2
+CUST1295,Customer 295,28,Female,Hyderabad,50511.0,17,22405.0,61,1,Store,1,Customer Group 2
+CUST1296,Customer 296,26,Male,Mangaluru,45500.0,11,19914.0,59,1,Mobile App,1,Customer Group 2
+CUST1297,Customer 297,52,Male,Mysuru,43778.0,7,7611.0,86,1,Website,1,Customer Group 2
+CUST1298,Customer 298,43,Female,Chennai,83858.0,27,38824.0,8,2,Website,0,Customer Group 1
+CUST1299,Customer 299,34,Female,Hyderabad,36528.0,2,9686.0,96,1,Store,1,Customer Group 2
+CUST1300,Customer 300,27,Female,Mumbai,69307.0,16,21362.0,52,2,Mobile App,1,Customer Group 2
+CUST1301,Customer 301,23,Female,Mangaluru,45635.0,17,27009.0,44,2,Website,1,Customer Group 2
+CUST1302,Customer 302,46,Male,Mumbai,84047.0,23,62163.0,11,4,Website,0,Customer Group 1
+CUST1303,Customer 303,57,Female,Mumbai,32241.0,13,25855.0,30,1,Mobile App,1,Customer Group 2
+CUST1304,Customer 304,50,Female,Hubballi,55526.0,13,11110.0,49,2,Store,1,Customer Group 2
+CUST1305,Customer 305,40,Female,Dharwad,45762.0,8,11267.0,25,5,Mobile App,1,Customer Group 2
+CUST1306,Customer 306,48,Female,Bengaluru,62899.0,6,15806.0,32,1,Store,1,Customer Group 2
+CUST1307,Customer 307,36,Male,Bengaluru,64511.0,27,54551.0,21,4,Mobile App,0,Customer Group 1
+CUST1308,Customer 308,25,Female,Mangaluru,57443.0,5,17151.0,26,4,Mobile App,1,Customer Group 2
+CUST1309,Customer 309,26,Male,Hubballi,100915.0,22,42121.0,23,4,Store,0,Customer Group 1
+CUST1310,Customer 310,23,Female,Pune,82956.0,23,39294.0,28,4,Store,0,Customer Group 1
+CUST1311,Customer 311,30,Male,Bengaluru,34328.0,8,9434.0,92,3,Store,1,Customer Group 2
+CUST1312,Customer 312,36,Male,Bengaluru,32218.0,6,10434.0,95,5,Website,1,Customer Group 2
+CUST1313,Customer 313,34,Male,Hyderabad,27379.0,4,8329.0,28,3,Mobile App,1,Customer Group 2
+CUST1314,Customer 314,47,Female,Bengaluru,38647.0,6,8717.0,85,2,Website,1,Customer Group 2
+CUST1315,Customer 315,55,Male,Mangaluru,33539.0,4,8008.0,47,2,Store,1,Customer Group 2
+CUST1316,Customer 316,31,Male,Hyderabad,71853.0,30,50434.0,22,2,Website,0,Customer Group 1
+CUST1317,Customer 317,54,Female,Hyderabad,122316.0,31,53254.0,33,4,Mobile App,0,Customer Group 1
+CUST1318,Customer 318,51,Female,Dharwad,59947.0,14,20669.0,12,5,Mobile App,1,Customer Group 2
+CUST1319,Customer 319,44,Female,Dharwad,45045.0,16,23355.0,33,5,Website,1,Customer Group 2
+CUST1320,Customer 320,34,Female,Mangaluru,56643.0,16,15466.0,34,5,Website,1,Customer Group 2
